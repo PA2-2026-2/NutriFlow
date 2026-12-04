@@ -208,6 +208,7 @@ describe('rotas do frontend', () => {
     expect(stylesheet.text).toContain("color: #b9c8b3");
     expect(stylesheet.text).toContain("#planSections .plan-row");
     expect(stylesheet.text).toContain("#plano .dashboard-surface");
+    expect(stylesheet.text).toContain(".nutritionists-goals-body");
 
     const dashboardScript = await request(app).get('/dashboard.js');
     expect(dashboardScript.statusCode).toBe(200);

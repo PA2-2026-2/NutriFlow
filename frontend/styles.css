@@ -3949,6 +3949,84 @@ main .dashboard-card:nth-of-type(5) {
   box-shadow: inset 0 0 0 1px rgba(150, 176, 139, 0.08);
 }
 
+:root[data-theme='dark'] .nutritionists-goals-body {
+  background:
+    radial-gradient(circle at 70% 0%, rgba(111, 150, 86, 0.08), transparent 30%),
+    linear-gradient(180deg, #101711 0%, #0d130e 100%);
+}
+
+:root[data-theme='dark'] .nutritionists-goals-body .dashboard-header,
+:root[data-theme='dark'] .nutritionists-goals-body main > section.dashboard-surface,
+:root[data-theme='dark'] .nutritionists-goals-body main > section > .dashboard-surface {
+  background: linear-gradient(165deg, #1d291e 0%, #172019 100%);
+  border: 1px solid rgba(150, 176, 139, 0.22);
+  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.24);
+  color: #edf4ea;
+}
+
+:root[data-theme='dark'] .nutritionists-goals-body .dashboard-header {
+  background: linear-gradient(135deg, #263728 0%, #1a251c 100%);
+}
+
+:root[data-theme='dark'] .nutritionists-goals-body .dashboard-header a,
+:root[data-theme='dark'] .nutritionists-goals-body .dashboard-header p,
+:root[data-theme='dark'] .nutritionists-goals-body .dashboard-header h1 {
+  color: #edf4ea;
+}
+
+:root[data-theme='dark'] .nutritionists-goals-body .dashboard-header > a:last-child {
+  background: #263628;
+  border-color: rgba(150, 176, 139, 0.32);
+  color: #edf4ea;
+}
+
+:root[data-theme='dark'] .nutritionists-goals-body .nf-field {
+  background: #263628;
+  border-color: rgba(150, 176, 139, 0.28);
+  color: #edf4ea;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.025);
+}
+
+:root[data-theme='dark'] .nutritionists-goals-body .nf-field span {
+  color: #aebda8;
+}
+
+:root[data-theme='dark'] .nutritionists-goals-body .nf-field input,
+:root[data-theme='dark'] .nutritionists-goals-body .nf-field select,
+:root[data-theme='dark'] .nutritionists-goals-body .nf-field textarea {
+  background: transparent;
+  color: #edf4ea;
+}
+
+:root[data-theme='dark'] .nutritionists-goals-body .nf-field select option {
+  background: #263628;
+  color: #edf4ea;
+}
+
+:root[data-theme='dark'] .nutritionists-goals-body .nf-field input::placeholder,
+:root[data-theme='dark'] .nutritionists-goals-body .nf-field textarea::placeholder {
+  color: #91a18c;
+  opacity: 1;
+}
+
+:root[data-theme='dark'] .nutritionists-goals-body #nutritionistGoalList > .dashboard-surface {
+  background: linear-gradient(165deg, #202d21 0%, #19231b 100%);
+  border-color: rgba(150, 176, 139, 0.24);
+}
+
+:root[data-theme='dark'] .nutritionists-goals-body #nutritionistGoalList .bg-nutriflow-100,
+:root[data-theme='dark'] .nutritionists-goals-body #nutritionistGoalList details {
+  background: #263628;
+  border-color: rgba(150, 176, 139, 0.24);
+  color: #edf4ea;
+}
+
+:root[data-theme='dark'] .nutritionists-goals-body #nutritionistGoalList details li {
+  background: #1a241b;
+  border-color: rgba(150, 176, 139, 0.18);
+  color: #edf4ea;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
