@@ -206,5 +206,11 @@ describe('rotas do frontend', () => {
     expect(stylesheet.text).toContain("color: #edf4ea");
     expect(stylesheet.text).toContain("background-color: #263628");
     expect(stylesheet.text).toContain("color: #b9c8b3");
+    expect(stylesheet.text).toContain("#planSections .plan-row");
+    expect(stylesheet.text).toContain("#plano .dashboard-surface");
+
+    const dashboardScript = await request(app).get('/dashboard.js');
+    expect(dashboardScript.statusCode).toBe(200);
+    expect(dashboardScript.text).toContain('plan-row plan-row-empty');
   });
 });

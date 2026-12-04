@@ -3904,6 +3904,51 @@ main .dashboard-card:nth-of-type(5) {
   color: #edf4ea;
 }
 
+:root[data-theme='dark'] #plano .dashboard-surface {
+  background: linear-gradient(165deg, #202b20 0%, #182218 100%);
+  border-color: rgba(150, 176, 139, 0.22);
+  box-shadow: 0 24px 54px rgba(0, 0, 0, 0.28);
+}
+
+:root[data-theme='dark'] #planSections .plan-row,
+:root[data-theme='dark'] #planSections > div {
+  background: linear-gradient(180deg, #263628 0%, #202d21 100%);
+  border: 1px solid rgba(150, 176, 139, 0.24);
+  color: #edf4ea;
+  box-shadow:
+    inset 4px 0 0 #85a96f,
+    0 12px 24px rgba(0, 0, 0, 0.18);
+}
+
+:root[data-theme='dark'] #planSections [class*='bg-[#'] {
+  background: #263628 !important;
+  border-color: rgba(150, 176, 139, 0.24) !important;
+}
+
+:root[data-theme='dark'] #planSections .text-nutriflow-950,
+:root[data-theme='dark'] #planSections .text-nutriflow-900,
+:root[data-theme='dark'] #planSections .text-nutriflow-800,
+:root[data-theme='dark'] #planSections h2,
+:root[data-theme='dark'] #planSections h3 {
+  color: #edf4ea;
+}
+
+:root[data-theme='dark'] #planSections .text-nutriflow-700,
+:root[data-theme='dark'] #planSections .text-nutriflow-600,
+:root[data-theme='dark'] #planSections .text-nutriflow-500 {
+  color: #bac9b5;
+}
+
+:root[data-theme='dark'] #planSections .plan-row-empty {
+  min-height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #bac9b5;
+  box-shadow: inset 0 0 0 1px rgba(150, 176, 139, 0.08);
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
