@@ -1405,7 +1405,7 @@ function renderPlan() {
   }
 
   if (!plan?.sections?.length) {
-    container.innerHTML = '<div class="plan-row text-sm text-nutriflow-600">Nenhum plano alimentar ativo para exibir.</div>';
+    container.innerHTML = '<div class="plan-row plan-row-empty"><p class="text-sm font-semibold">Nenhum plano alimentar ativo para exibir.</p></div>';
     return;
   }
 
