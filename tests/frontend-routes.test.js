@@ -202,5 +202,9 @@ describe('rotas do frontend', () => {
     expect(stylesheet.text).toContain(".nf-skip-link");
     expect(stylesheet.text).toContain(".nf-theme-toggle");
     expect(stylesheet.text).toContain(".nf-back-to-top");
+    expect(stylesheet.text).toContain(".text-nutriflow-950");
+    expect(stylesheet.text).toContain("color: #edf4ea");
+    expect(stylesheet.text).toContain("background-color: #263628");
+    expect(stylesheet.text).toContain("color: #b9c8b3");
   });
 });

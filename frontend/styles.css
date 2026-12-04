@@ -3823,6 +3823,87 @@ main .dashboard-card:nth-of-type(5) {
   border-color: rgba(150, 176, 139, 0.28);
 }
 
+:root[data-theme='dark'] .dashboard-surface .text-nutriflow-950,
+:root[data-theme='dark'] .dashboard-surface .text-nutriflow-900,
+:root[data-theme='dark'] .dashboard-surface .text-nutriflow-800,
+:root[data-theme='dark'] .dashboard-surface h1,
+:root[data-theme='dark'] .dashboard-surface h2,
+:root[data-theme='dark'] .dashboard-surface h3,
+:root[data-theme='dark'] .dashboard-surface h4,
+:root[data-theme='dark'] .auth-content .text-nutriflow-950,
+:root[data-theme='dark'] .auth-content .text-nutriflow-900,
+:root[data-theme='dark'] .auth-content .text-nutriflow-800 {
+  color: #edf4ea;
+}
+
+:root[data-theme='dark'] .dashboard-surface .text-nutriflow-700,
+:root[data-theme='dark'] .dashboard-surface .text-nutriflow-600,
+:root[data-theme='dark'] .dashboard-surface .text-nutriflow-500,
+:root[data-theme='dark'] .dashboard-surface .text-nutriflow-400,
+:root[data-theme='dark'] .dashboard-surface small,
+:root[data-theme='dark'] .auth-content .text-nutriflow-700,
+:root[data-theme='dark'] .auth-content .text-nutriflow-600,
+:root[data-theme='dark'] .auth-content .text-nutriflow-500 {
+  color: #b9c8b3;
+}
+
+:root[data-theme='dark'] .dashboard-surface [class*='bg-white'],
+:root[data-theme='dark'] .dashboard-surface [class*='bg-nutriflow-50'],
+:root[data-theme='dark'] .dashboard-surface [class*='bg-nutriflow-100'],
+:root[data-theme='dark'] .auth-content [class*='bg-nutriflow-50'],
+:root[data-theme='dark'] .auth-content [class*='bg-nutriflow-100'] {
+  background-color: #263628 !important;
+  border-color: rgba(150, 176, 139, 0.24) !important;
+  color: #edf4ea;
+}
+
+:root[data-theme='dark'] .dashboard-surface [class*='bg-white'] .text-nutriflow-950,
+:root[data-theme='dark'] .dashboard-surface [class*='bg-white'] .text-nutriflow-900,
+:root[data-theme='dark'] .dashboard-surface [class*='bg-white'] .text-nutriflow-800,
+:root[data-theme='dark'] .dashboard-surface [class*='bg-nutriflow-50'] .text-nutriflow-950,
+:root[data-theme='dark'] .dashboard-surface [class*='bg-nutriflow-50'] .text-nutriflow-900,
+:root[data-theme='dark'] .dashboard-surface [class*='bg-nutriflow-50'] .text-nutriflow-800,
+:root[data-theme='dark'] .dashboard-surface [class*='bg-nutriflow-100'] .text-nutriflow-950,
+:root[data-theme='dark'] .dashboard-surface [class*='bg-nutriflow-100'] .text-nutriflow-900,
+:root[data-theme='dark'] .dashboard-surface [class*='bg-nutriflow-100'] .text-nutriflow-800 {
+  color: #edf4ea;
+}
+
+:root[data-theme='dark'] .dashboard-surface [class*='bg-white'] .text-nutriflow-700,
+:root[data-theme='dark'] .dashboard-surface [class*='bg-white'] .text-nutriflow-600,
+:root[data-theme='dark'] .dashboard-surface [class*='bg-white'] .text-nutriflow-500,
+:root[data-theme='dark'] .dashboard-surface [class*='bg-nutriflow-50'] .text-nutriflow-700,
+:root[data-theme='dark'] .dashboard-surface [class*='bg-nutriflow-50'] .text-nutriflow-600,
+:root[data-theme='dark'] .dashboard-surface [class*='bg-nutriflow-50'] .text-nutriflow-500,
+:root[data-theme='dark'] .dashboard-surface [class*='bg-nutriflow-100'] .text-nutriflow-700,
+:root[data-theme='dark'] .dashboard-surface [class*='bg-nutriflow-100'] .text-nutriflow-600,
+:root[data-theme='dark'] .dashboard-surface [class*='bg-nutriflow-100'] .text-nutriflow-500 {
+  color: #b9c8b3;
+}
+
+:root[data-theme='dark'] .dashboard-surface [class*='text-nutriflow-'],
+:root[data-theme='dark'] .dashboard-surface [class*='placeholder:text-nutriflow-'] {
+  text-shadow: none;
+}
+
+:root[data-theme='dark'] .dashboard-surface input::placeholder,
+:root[data-theme='dark'] .dashboard-surface textarea::placeholder,
+:root[data-theme='dark'] .auth-content input::placeholder,
+:root[data-theme='dark'] .auth-content textarea::placeholder {
+  color: #91a18c;
+  opacity: 1;
+}
+
+:root[data-theme='dark'] .dashboard-surface [class*='border-nutriflow'],
+:root[data-theme='dark'] .dashboard-surface [class*='divide-nutriflow'] {
+  border-color: rgba(150, 176, 139, 0.24) !important;
+}
+
+:root[data-theme='dark'] .dashboard-surface .nf-field,
+:root[data-theme='dark'] .dashboard-surface label {
+  color: #edf4ea;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
